@@ -38,6 +38,9 @@ jobs:
           cp -r images site-src/
           cp -r stylesheets site-src/
 
+      - name: Build ronbun kit
+        run: python scripts/build_kit.py site-src/ronbun-kit.zip
+
       - name: Build site
         run: mkdocs build
 
